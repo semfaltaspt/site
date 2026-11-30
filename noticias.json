@@ -1,0 +1,219 @@
+{
+ "noticias": [
+  {
+   "id": "2026-11-29-deusser-vence-em-madrid-com-o-cavalo-novo",
+   "data": "2026-11-29",
+   "tema": "resultados",
+   "pt": false,
+   "destaque": true,
+   "local": "Taça do Mundo · Madrid",
+   "titulo": "Deusser vence em Madrid com o cavalo novo",
+   "texto": "Daniel Deusser e Navarro van het Eelshof foram o único conjunto sem faltas no desempate, na primeira Taça do Mundo juntos. Seis conjuntos chegaram ao desempate, de 40 à partida.",
+   "podio": [
+    [
+     "1",
+     "Daniel Deusser (GER)",
+     "Navarro van het Eelshof",
+     "41,60 s",
+     "sem faltas"
+    ],
+    [
+     "2",
+     "Peder Fredricson (SWE)",
+     "SV Vroom de la Pomme Z",
+     "41,91 s",
+     "4 faltas"
+    ],
+    [
+     "3",
+     "Eduardo Menezes (BRA)",
+     "H5 Knockando",
+     "43,35 s",
+     "4 faltas"
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "FEI",
+     "url": "https://inside.fei.org/media-updates/deusser-masters-madrid-faultless-world-cup-victory",
+     "data": "29 nov"
+    },
+    {
+     "nome": "EFE / Infobae",
+     "url": "https://www.infobae.com/espana/agencias/2026/11/29/el-aleman-daniel-deusser-gana-la-prueba-de-la-copa-del-mundo-de-saltos-en-madrid/",
+     "data": "29 nov"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-rodrigo-sampaio-peixoto-vence-o-grande-premio-csi4-de-saint-lo",
+   "data": "2026-11-29",
+   "tema": "resultados",
+   "pt": true,
+   "destaque": false,
+   "titulo": "Rodrigo Sampaio Peixoto vence o Grande Prémio CSI4* de Saint-Lô",
+   "texto": "Com Orion As, ganhou o Grande Prémio Département de La Manche (CSI4*, 1,55 m), em França. Só dois de 50 conjuntos chegaram ao desempate, e bateu Gregory Wathelet (Herald d'Émeraude).",
+   "fontes": [
+    {
+     "nome": "Ouest-France",
+     "url": "https://www.ouest-france.fr/sport/equitation/equitation-au-terme-dun-barrage-a-seulement-deux-cavaliers-le-portugais-rodrigo-sampaio-peixoto-remporte-le-csi-4-etoiles-de-saint-lo-529be37c-ea79-11f1-8e4e-f44a9b15a834",
+     "data": "29 nov"
+    },
+    {
+     "nome": "World of Showjumping",
+     "url": "https://www.worldofshowjumping.com/All-other-events/Rodrigo-Sampaio-Peixoto-and-Orion-As-best-in-CSI4-155m-Grand-Prix-Departement-de-La-Manche-in-Saint-Lo.html",
+     "data": "29 nov"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-rodrigo-giesteira-almeida-vence-o-grande-premio-csi3-de-baicoi",
+   "data": "2026-11-29",
+   "tema": "resultados",
+   "pt": true,
+   "destaque": false,
+   "titulo": "Rodrigo Giesteira Almeida vence o Grande Prémio CSI3* de Baicoi",
+   "texto": "Com Karonia.L, sem faltas no percurso e no desempate do Grande Prémio CSI3* (1,50 m), na Roménia, em 41,00 s. 16 conjuntos no desempate, de 45 à partida. Foi a terceira vitória da semana em Baicoi.",
+   "fontes": [
+    {
+     "nome": "Comité Olímpico de Portugal",
+     "url": "https://comiteolimpicoportugal.pt/configuracoes/lista-de-noticias/rodrigo-giesteira-almeida-de-novo-no-podio-na-romenia",
+     "data": "29 nov"
+    },
+    {
+     "nome": "Horses.nl",
+     "url": "https://www.horses.nl/springen/springen-internationaal/mel-thijssen-zevende-in-roemeense-150-gp/",
+     "data": "30 nov"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-duarte-seabra-vence-a-primeira-prova-do-5-de-madrid",
+   "data": "2026-11-29",
+   "tema": "resultados",
+   "pt": true,
+   "destaque": false,
+   "titulo": "Duarte Seabra vence a primeira prova do 5* de Madrid",
+   "texto": "Com Fernhill Leonardo, ganhou o Troféu UAX (1,45 m) em 64,50 s, o mais rápido de 49 conjuntos, à frente de Lorenzo de Luca e Manuel Fernández.",
+   "fontes": [
+    {
+     "nome": "Confederação do Desporto de Portugal",
+     "url": "https://www.cdp.pt/2026/11/27/duarte-seabra-vence-no-madrid-horse-week/",
+     "data": "27 nov"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-seabra-8-no-trofeu-virtus-e-dois-podios-portugueses-no-csi1",
+   "data": "2026-11-29",
+   "tema": "resultados",
+   "pt": true,
+   "destaque": false,
+   "titulo": "Seabra 8.º no Troféu Virtus e dois pódios portugueses no CSI1*",
+   "texto": "Duarte Seabra foi 8.º no Troféu Virtus (1,45 m) com Fernhill Leonardo. No CSI1*, Martim Portela de Morais (Inco van den Bisschop) foi 2.º e Bernardo Seabra (Ballyengland Logic) 3.º, a 1,30 m.",
+   "fontes": [
+    {
+     "nome": "Equisport",
+     "url": "https://www.equisport.pt/noticias/portugueses-em-destaque-nas-provas-de-sabado-do-madrid-horse-week/",
+     "data": "29 nov"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-1-milhao-de-euros-pelo-cavalo-many-reasons",
+   "data": "2026-11-29",
+   "tema": "mercado",
+   "pt": false,
+   "destaque": false,
+   "titulo": "1 milhão de euros pelo cavalo Many Reasons",
+   "texto": "Um Selle Français de 6 anos foi o preço mais alto do leilão Holger Hetzel, na Alemanha. A égua Cicero Z, de 7 anos, foi vendida por 750 mil euros a um comprador do Dubai.",
+   "fontes": [
+    {
+     "nome": "Spring-Reiter",
+     "url": "https://www.spring-reiter.de/en/21-internationale-springpferdeauktion-von-holger-hetzel-preisspitze-bei-einer-million-euro/",
+     "data": "26 nov"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-novo-circuito-de-300-milhoes-de-dolares-com-etapa-em-hickstead",
+   "data": "2026-11-29",
+   "tema": "bastidores",
+   "pt": false,
+   "destaque": false,
+   "titulo": "Novo circuito de 300 milhões de dólares, com etapa em Hickstead",
+   "texto": "A Premier Jumping League, de Frank McCourt, arranca no próximo ano com nove etapas por equipas e 1 milhão de dólares em prémios por concurso. Hickstead recebe uma etapa de 20 a 22 de agosto.",
+   "fontes": [
+    {
+     "nome": "Horse & Hound",
+     "url": "https://www.horseandhound.co.uk/equestrian-sports/showjumping/hickstead-pjl",
+     "data": "29 nov"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-united-touch-s-campeao-da-europa-continua-em-recuperacao",
+   "data": "2026-11-29",
+   "tema": "bastidores",
+   "pt": false,
+   "destaque": false,
+   "titulo": "United Touch S, campeão da Europa, continua em recuperação",
+   "texto": "O garanhão de 14 anos de Richard Vogel teve uma infeção grave em outubro. Está a melhorar aos poucos e ainda não há data de regresso.",
+   "fontes": [
+    {
+     "nome": "Horse & Hound",
+     "url": "https://www.horseandhound.co.uk/equestrian-sports/showjumping/united-touch-s-update",
+     "data": "9 nov"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-graham-fletcher-defende-um-handicap-como-no-golfe",
+   "data": "2026-11-29",
+   "tema": "bastidores",
+   "pt": false,
+   "destaque": false,
+   "titulo": "Graham Fletcher defende um “handicap” como no golfe",
+   "texto": "O antigo cavaleiro propõe que só se suba de altura depois de quatro duplos limpos a cada nível, um sistema que diz já existir na Suécia e na Alemanha.",
+   "fontes": [
+    {
+     "nome": "Horse & Hound",
+     "url": "https://www.horseandhound.co.uk/equestrian-sports/showjumping/golf-handicap-for-horse-sport-graham-fletcher",
+     "data": "26 nov"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-cacharel-de-joe-stockdale-retira-se-da-competicao",
+   "data": "2026-11-29",
+   "tema": "bastidores",
+   "pt": false,
+   "destaque": false,
+   "titulo": "Cacharel, de Joe Stockdale, retira-se da competição",
+   "texto": "O cavalo medalhado do britânico sai no topo e fica em casa, com a família.",
+   "fontes": [
+    {
+     "nome": "Horse & Hound",
+     "url": "https://www.horseandhound.co.uk/equestrian-sports/showjumping/equine-america-cacharel-retires",
+     "data": "24 nov"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-morreu-john-pearce-olimpico-canadiano-aos-66-anos",
+   "data": "2026-11-29",
+   "tema": "bastidores",
+   "pt": false,
+   "destaque": false,
+   "titulo": "Morreu John Pearce, olímpico canadiano, aos 66 anos",
+   "texto": "Cavaleiro e treinador, representou o Canadá em Sydney 2000 e ganhou a Taça das Nações de Spruce Meadows em 2006.",
+   "fontes": [
+    {
+     "nome": "Horse & Hound",
+     "url": "https://www.horseandhound.co.uk/equestrian-sports/showjumping/canadian-olympian-john-pearce-dies-aged-66",
+     "data": "24 nov"
+    }
+   ]
+  }
+ ]
+}
