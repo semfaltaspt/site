@@ -49,7 +49,7 @@ footer a{color:var(--m)}
 <script>
 fetch('posts.json?'+Date.now()).then(r=>r.json()).then(d=>{
  const g=document.getElementById('g');
- const p=(d.posts||[]).slice().sort((a,b)=>b.data.localeCompare(a.data));
+ const p=(d.posts||[]).map((x,i)=>[x,i]).sort((a,b)=>b[0].data.localeCompare(a[0].data)||b[1]-a[1]).map(x=>x[0]);
  if(!p.length){g.outerHTML='<p class="vazio">Ainda sem posts.</p>';return}
  g.innerHTML=p.map(x=>`<a href="${x.link}"><img src="${x.img}" alt="${x.titulo.replace(/"/g,'&quot;')}" loading="lazy"></a>`).join('');
 }).catch(()=>{});
