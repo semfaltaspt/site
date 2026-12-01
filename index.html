@@ -182,7 +182,7 @@ function inicio(){
  const vistos=new Set([dest]);const pega=(l,k)=>{const r=l.filter(n=>!vistos.has(n)).slice(0,k);r.forEach(n=>vistos.add(n));return r};
  let h=hero(dest)+'<main class="wrap">';
  const ps=P.slice().reverse().filter(p=>p.id!=='lancamento').slice(0,4);
- if(ps.length)h+=`<section class="bloco"><div class="shead"><h2>Os nossos posts</h2><a href="feed">Ver o feed →</a></div><div class="posts">${ps.map(p=>`<a href="${esc(p.link)}"${ext}><img src="${esc(p.img)}" alt="${esc(p.titulo)}" loading="lazy"></a>`).join('')}</div></section>`;
+ if(ps.length)h+=`<section class="bloco"><div class="shead"><h2>Últimos posts</h2><a href="feed">Ver o feed →</a></div><div class="posts">${ps.map(p=>`<a href="${esc(p.link)}"${ext}><img src="${esc(p.img)}" alt="${esc(p.titulo)}" loading="lazy"></a>`).join('')}</div></section>`;
  const pt=pega(todas.filter(n=>n.pt),4);
  if(pt.length)h+=`<section class="bloco"><div class="shead"><h2><i>●</i> Portugueses</h2><a href="#/tema/portugueses">Ver todas →</a></div><div class="grid">${pt.map(card).join('')}</div></section>`;
  const ult=pega(todas,6);
