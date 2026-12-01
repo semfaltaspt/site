@@ -1,6 +1,48 @@
 {
  "noticias": [
   {
+   "id": "2026-12-01-fei-elege-novo-presidente",
+   "data": "2026-12-01",
+   "tema": "bastidores",
+   "pt": false,
+   "destaque": false,
+   "titulo": "A FEI elege um novo presidente este sábado",
+   "texto": "Ingmar De Vos sai ao fim de três mandatos. Sabrina Ibáñez, Mark Samuel e Jack Huang disputam o cargo na Assembleia Geral de 5 de dezembro, em Jiangyin, na China. É a primeira eleição disputada desde 2014. Na mesma reunião vota-se uma proposta para os Jogos de Los Angeles 2028: desempate sempre que houver empate nos pontos para as medalhas.",
+   "fontes": [
+    {
+     "nome": "World of Showjumping",
+     "url": "https://www.worldofshowjumping.com/en/News/FEI-Update-All-you-need-to-know-about-the-FEI-General-Assembly-2026.html",
+     "data": "30 nov"
+    },
+    {
+     "nome": "Horse Sport",
+     "url": "https://horsesport.com/horse-news/fei-presidential-candidate-election-manifestos-available/",
+     "data": "jul"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-26-horse-sport-ireland-liquidacao",
+   "data": "2026-11-26",
+   "tema": "bastidores",
+   "pt": false,
+   "destaque": false,
+   "titulo": "Federação irlandesa entra em liquidação",
+   "texto": "O Supremo Tribunal irlandês confirmou a liquidação da Horse Sport Ireland, que estava em recuperação desde agosto por não conseguir pagar as dívidas. As federações de saltos, concurso completo, dressage e para-equestre juntaram-se numa nova entidade e pediram à FEI para serem reconhecidas.",
+   "fontes": [
+    {
+     "nome": "RTÉ",
+     "url": "https://www.rte.ie/news/ireland/2026/1126/1600689-horse-sport-ireland/",
+     "data": "26 nov"
+    },
+    {
+     "nome": "World of Showjumping",
+     "url": "https://www.worldofshowjumping.com/en/News/Horse-Sport-Ireland-faces-liquidation.html",
+     "data": "27 nov"
+    }
+   ]
+  },
+  {
    "id": "2026-11-29-deusser-vence-em-madrid-com-o-cavalo-novo",
    "data": "2026-11-29",
    "tema": "resultados",
