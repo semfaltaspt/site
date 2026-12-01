@@ -128,11 +128,16 @@
    "pt": false,
    "destaque": false,
    "titulo": "1 milhão de euros pelo cavalo Many Reasons",
-   "texto": "Um Selle Français de 6 anos foi o preço mais alto do leilão Holger Hetzel, na Alemanha. A égua Cicero Z, de 7 anos, foi vendida por 750 mil euros a um comprador do Dubai.",
+   "texto": "Um cavalo francês de 6 anos foi o preço mais alto do leilão de Holger Hetzel, em Goch, na Alemanha. A égua Firestarter, de 7 anos, filha de Cicero Z van Paemel, foi vendida por 750 mil euros a um comprador do Dubai.",
    "fontes": [
     {
      "nome": "Spring-Reiter",
      "url": "https://www.spring-reiter.de/en/21-internationale-springpferdeauktion-von-holger-hetzel-preisspitze-bei-einer-million-euro/",
+     "data": "26 nov"
+    },
+    {
+     "nome": "Reitturniere.de",
+     "url": "https://reitturniere.de/news/26112026-21-internationale-springpferdeauktion-von-holger-hetzel-preisspitze-bei-einer-million",
      "data": "26 nov"
     }
    ]
