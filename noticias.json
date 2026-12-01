@@ -1,6 +1,28 @@
 {
  "noticias": [
   {
+   "id": "2026-12-01-tres-candidatos-para-liderar-a-fei",
+   "data": "2026-12-01",
+   "tema": "bastidores",
+   "pt": false,
+   "destaque": false,
+   "local": "FEI · Eleição do presidente",
+   "titulo": "Três candidatos para liderar a FEI",
+   "texto": "Sabrina Ibáñez (El Salvador), secretária-geral da FEI, Jack Huang (Taipé Chinês), vice-presidente, e Mark Samuel (Canadá), antigo vice-presidente, disputam a sucessão de Ingmar De Vos, que termina o terceiro e último mandato. A eleição é a 5 de dezembro, na Assembleia Geral de Jiangyin, na China.",
+   "fontes": [
+    {
+     "nome": "FEI / Horse Sport",
+     "url": "https://horsesport.com/horse-news/three-candidates-fei-presidential-race-2026/",
+     "data": "16 jun"
+    },
+    {
+     "nome": "IJRC / Horse Sport",
+     "url": "https://horsesport.com/horse-news/fei-general-assembly-26-key-rule-proposals-for-jumping-riders/",
+     "data": "24 nov"
+    }
+   ]
+  },
+  {
    "id": "2026-11-29-nina-mallevaey-vence-o-grande-premio-csi4-de-wellington",
    "data": "2026-11-29",
    "tema": "resultados",
