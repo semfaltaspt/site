@@ -1,6 +1,72 @@
 {
  "noticias": [
   {
+   "id": "2026-11-29-nina-mallevaey-vence-o-grande-premio-csi4-de-wellington",
+   "data": "2026-11-29",
+   "tema": "resultados",
+   "pt": false,
+   "destaque": false,
+   "local": "Grande Prémio CSI4* · Wellington",
+   "titulo": "Nina Mallevaey ganha o primeiro GP 4* com Destine To Be",
+   "texto": "A francesa e Destine To Be foram os mais rápidos sem faltas no desempate do Grande Prémio Holiday & Horses (CSI4*, 1,55 m, 200 mil dólares), em Wellington, nos EUA, com 35,78 s. Daniel Bluman (Corbie V.V.) ficou a quatro centésimos e Felipe Amaral (H5 Kay's Pleasure Hero) foi 3.º.",
+   "podio": [
+    [
+     "1",
+     "Nina Mallevaey (FRA)",
+     "Destine To Be",
+     "35,78 s",
+     "sem faltas"
+    ],
+    [
+     "2",
+     "Daniel Bluman (ISR)",
+     "Corbie V.V.",
+     "35,82 s",
+     "sem faltas"
+    ],
+    [
+     "3",
+     "Felipe Amaral (BRA)",
+     "H5 Kay's Pleasure Hero",
+     "37,69 s",
+     "sem faltas"
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "Grand Prix",
+     "url": "https://grandprix.info/fr/160788/A-Wellington-Nina-Mallevaey-et-Destine-To-Be-decrochent-leur-premier-Grand-Prix-4/",
+     "data": "30 nov"
+    },
+    {
+     "nome": "Chronicle of the Horse",
+     "url": "https://chronofhorse.com/en/article/Mallevaey-And-Destine-To-Be-Top-Wellington-CSI4-Grand-Prix/",
+     "data": "29 nov"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-h-m-indiana-despede-se-da-competicao",
+   "data": "2026-11-30",
+   "tema": "bastidores",
+   "pt": false,
+   "destaque": false,
+   "titulo": "H&M Indiana, de Malin Baryard-Johnsson, retira-se da competição",
+   "texto": "A égua de 18 anos, ouro por equipas nos Jogos de Tóquio e no Mundial de Herning com a Suécia, despede-se a 4 de dezembro no Sweden International Horse Show. «É o fim de uma era», escreveu a cavaleira.",
+   "fontes": [
+    {
+     "nome": "Spring-Reiter",
+     "url": "https://www.spring-reiter.de/en/malin-baryard-johnsson-schickt-ihre-gold-stute-hm-indiana-in-den-verdienten-ruhestand/",
+     "data": "30 nov"
+    },
+    {
+     "nome": "Tidningen Ridsport",
+     "url": "https://www.tidningenridsport.se/hm-indiana-pensioneras-oerhort-vemodigt-men-ocksa-alldeles-ratt/",
+     "data": "30 nov"
+    }
+   ]
+  },
+  {
    "id": "2026-12-01-fei-elege-novo-presidente",
    "data": "2026-12-01",
    "tema": "bastidores",
