@@ -7,7 +7,7 @@
    "pt": false,
    "destaque": false,
    "titulo": "A FEI elege um novo presidente este sábado",
-   "texto": "Ingmar De Vos sai ao fim de três mandatos. Sabrina Ibáñez, Mark Samuel e Jack Huang disputam o cargo na Assembleia Geral de 5 de dezembro, em Jiangyin, na China. É a primeira eleição disputada desde 2014. Na mesma reunião vota-se uma proposta para os Jogos de Los Angeles 2028: desempate sempre que houver empate nos pontos para as medalhas.",
+   "texto": "Ingmar De Vos sai ao fim de três mandatos. Sabrina Ibáñez, Mark Samuel e Jack Huang disputam o cargo na Assembleia Geral de 5 de dezembro, em Jiangyin, na China. É a primeira eleição disputada desde 2014.",
    "fontes": [
     {
      "nome": "World of Showjumping",
@@ -28,11 +28,16 @@
    "pt": false,
    "destaque": false,
    "titulo": "Federação irlandesa entra em liquidação",
-   "texto": "O Supremo Tribunal irlandês confirmou a liquidação da Horse Sport Ireland, que estava em recuperação desde agosto por não conseguir pagar as dívidas. As federações de saltos, concurso completo, dressage e para-equestre juntaram-se numa nova entidade e pediram à FEI para serem reconhecidas.",
+   "texto": "A justiça irlandesa confirmou a liquidação da Horse Sport Ireland, a federação equestre do país, que estava em recuperação desde agosto por não conseguir pagar as dívidas. O Governo diz ter feito tudo para a salvar, mas não houve acordo.",
    "fontes": [
     {
      "nome": "RTÉ",
      "url": "https://www.rte.ie/news/ireland/2026/1126/1600689-horse-sport-ireland/",
+     "data": "26 nov"
+    },
+    {
+     "nome": "The Irish Times",
+     "url": "https://www.irishtimes.com/crime-law/courts/2026/11/26/horse-sport-ireland-officially-enters-liquidation/",
      "data": "26 nov"
     },
     {
