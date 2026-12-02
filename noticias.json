@@ -1,6 +1,33 @@
 {
  "noticias": [
   {
+   "id": "2026-11-27-frank-rothenberger-deixa-o-chio-aachen",
+   "data": "2026-11-27",
+   "tema": "bastidores",
+   "pt": false,
+   "destaque": false,
+   "local": "CHIO Aachen · Desenhador de percursos",
+   "titulo": "Frank Rothenberger deixa o CHIO Aachen ao fim de 24 anos",
+   "texto": "O desenhador de percursos do CHIO Aachen desde 2003 despede-se depois do Mundial de agosto. Assinou em Aachen os percursos dos Jogos Equestres Mundiais de 2006, dos Europeus de 2015 e do Mundial de 2026. Sucede-lhe Peter Schumacher, na equipa de percursos de Aachen desde 2012, a partir de 2027. «Um romance emocionante que agora chegou ao fim, como o ponto final depois de uma bela frase», disse Rothenberger.",
+   "fontes": [
+    {
+     "nome": "Equisport",
+     "url": "https://www.equisport.pt/noticias/frank-rothenberger-deixa-funcoes-de-chefe-de-pista-do-chio-aachen-apos-24-anos/",
+     "data": "1 dez"
+    },
+    {
+     "nome": "Spring-Reiter",
+     "url": "https://www.spring-reiter.de/en/frank-rothenberger-beendet-taetigkeit-als-parcourschef-beim-chio-aachen/",
+     "data": "27 nov"
+    },
+    {
+     "nome": "Horse Network",
+     "url": "https://horsenetwork.com/2026/11/is-it-even-aachen-without-frank/",
+     "data": "27 nov"
+    }
+   ]
+  },
+  {
    "id": "2026-12-01-tres-candidatos-para-liderar-a-fei",
    "data": "2026-12-01",
    "tema": "bastidores",
