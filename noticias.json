@@ -1,6 +1,33 @@
 {
  "noticias": [
   {
+   "id": "2026-12-01-jos-verlooy-suspenso-por-um-mes",
+   "data": "2026-12-01",
+   "tema": "bastidores",
+   "pt": false,
+   "destaque": false,
+   "local": "FEI · Regra do sangue",
+   "titulo": "Jos Verlooy suspenso por um mês",
+   "texto": "O cavaleiro belga recebeu da FEI o segundo cartão de aviso (Jumping Recorded Warning) pela regra do sangue no cavalo, depois de um primeiro na Taça das Nações CSIO5* de Dublin. O segundo surgiu na China League, em Chengdu, onde tinha sido 3.º com Kraque Boom D'Avifauna Z e 4.º com Obella JS. Os dois avisos dão uma suspensão de um mês.",
+   "fontes": [
+    {
+     "nome": "Spring-Reiter",
+     "url": "https://www.spring-reiter.de/en/zum-zweiten-mal-blut-am-pferd-jos-verlooy-fuer-einen-monat-gesperrt/",
+     "data": "1 dez"
+    },
+    {
+     "nome": "Hooforia",
+     "url": "https://www.hooforia.com/news/blut-am-pferd-belgiens-jos-verlooy-fuer-einen-monat-gesperrt/",
+     "data": "2 dez"
+    },
+    {
+     "nome": "World of Showjumping",
+     "url": "https://www.worldofshowjumping.com/en/News/Belgium-s-Jos-Verlooy-suspended-following-two-Jumping-Recorded-Warnings.html",
+     "data": "dez"
+    }
+   ]
+  },
+  {
    "id": "2026-11-27-frank-rothenberger-deixa-o-chio-aachen",
    "data": "2026-11-27",
    "tema": "bastidores",
