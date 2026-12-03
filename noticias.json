@@ -1,6 +1,50 @@
 {
  "noticias": [
   {
+   "id": "2026-12-02-rodrigo-giesteira-volta-a-vencer-em-baicoi",
+   "data": "2026-12-02",
+   "tema": "resultados",
+   "pt": true,
+   "destaque": false,
+   "local": "CSI Baicoi · Roménia",
+   "titulo": "Rodrigo Giesteira volta a vencer em Baicoi",
+   "texto": "No arranque da segunda semana na Roménia, venceu com Solidat a prova do Big Tour CSI2* (1,40 m, qualificativa para o Grande Prémio): sem faltas, em 64,50 s, o mais rápido entre 56 conjuntos. No mesmo dia foi 2.º no Silver Tour CSI4* (1,35 m) com Statis Conti, também sem faltas, em 63,08 s.",
+   "fontes": [
+    {
+     "nome": "Comité Olímpico de Portugal",
+     "url": "https://comiteolimpicoportugal.pt/configuracoes/lista-de-noticias/rodrigo-giesteira-almeida-volta-a-brilhar-na-romenia-com-dois-podios/",
+     "data": "2 dez"
+    },
+    {
+     "nome": "Equipe Online (resultados)",
+     "url": "https://online.equipe.com/startlists/1334259",
+     "data": "2 dez"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-fei-equipass-obrigatorio-em-2027",
+   "data": "2026-12-02",
+   "tema": "bastidores",
+   "pt": false,
+   "destaque": false,
+   "local": "FEI · Direção em Jiangyin",
+   "titulo": "Passaporte digital Equipass obrigatório nos concursos FEI em 2027",
+   "texto": "Na reunião de Jiangyin, antes da Assembleia Geral, a direção da FEI anunciou que o Equipass passa a ser obrigatório em todos os concursos FEI em 2027, se a Assembleia aprovar o novo Regulamento Veterinário. Aprovou também as regras de 2027 do ranking Longines, da Longines League of Nations, do Global Champions Tour e da Global Champions League, e adiou a atribuição dos apuramentos olímpicos do grupo C (Europa Central e de Leste).",
+   "fontes": [
+    {
+     "nome": "FEI",
+     "url": "https://inside.fei.org/media-updates",
+     "data": "2 dez"
+    },
+    {
+     "nome": "World of Showjumping",
+     "url": "https://www.worldofshowjumping.com/en/News/FEI-Update-Summary-of-decisions-taken-by-FEI-Board-at-in-person-meeting-in-Jiangyin.html",
+     "data": "2 dez"
+    }
+   ]
+  },
+  {
    "id": "2026-12-01-jos-verlooy-suspenso-por-um-mes",
    "data": "2026-12-01",
    "tema": "bastidores",
