@@ -1,6 +1,51 @@
 {
  "noticias": [
   {
+   "id": "2026-12-04-rodrigo-giesteira-no-podio-do-csi4-de-baicoi",
+   "data": "2026-12-04",
+   "tema": "resultados",
+   "pt": true,
+   "destaque": false,
+   "local": "CSI4* Baicoi · Roménia",
+   "titulo": "Rodrigo Giesteira no pódio do CSI4* de Baicoi",
+   "texto": "Na segunda semana do Phoenix Riders Winter Tour, na Roménia, foi 2.º na prova de 1,50 m do CSI4* com Karonia.L, sem faltas no percurso e no desempate, em 34,75 s. Venceu Emanuele Gaudiano (Itália), com Nikolaj de Music, em 33,23 s; Giacomo Bassi (Itália) foi 3.º com Cash du Pratel, em 36,19 s.",
+   "podio": [
+    [
+     "1",
+     "Emanuele Gaudiano (ITA)",
+     "Nikolaj de Music",
+     "33,23 s",
+     "sem faltas"
+    ],
+    [
+     "2",
+     "Rodrigo Giesteira (POR)",
+     "Karonia.L",
+     "34,75 s",
+     "sem faltas"
+    ],
+    [
+     "3",
+     "Giacomo Bassi (ITA)",
+     "Cash du Pratel",
+     "36,19 s",
+     "sem faltas"
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "Comité Olímpico de Portugal",
+     "url": "https://comiteolimpicoportugal.pt/configuracoes/lista-de-noticias/rodrigo-giesteira-almeida-alcanca-novo-podio-no-csi-baicoi",
+     "data": "4 dez"
+    },
+    {
+     "nome": "Chevaux.info",
+     "url": "https://www.chevaux.info/gaudiano-simpose-a-baicoi-devant-almeida/",
+     "data": "4 dez"
+    }
+   ]
+  },
+  {
    "id": "2026-12-02-rodrigo-giesteira-volta-a-vencer-em-baicoi",
    "data": "2026-12-02",
    "tema": "resultados",
