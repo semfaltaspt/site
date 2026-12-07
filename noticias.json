@@ -43,7 +43,8 @@
      "url": "https://online.equipe.com/startlists/1335516",
      "data": "6 dez"
     }
-   ]
+   ],
+   "img": "post-2026-12-08-gilsantos.png"
   },
   {
    "id": "2026-12-06-tanganho-teatro-equestre-no-quintas-equestrian-center",
@@ -92,7 +93,8 @@
      "url": "https://www.worldofshowjumping.com/World-Cup-events/VIDEO-Alcapone-des-Carmille-gifts-Peder-Fredricson-first-Longines-FEI-Jumping-World-Cup-win-in-A-Coruna.html",
      "data": "dez"
     }
-   ]
+   ],
+   "img": "post-2026-12-08-fredricson.png"
   },
   {
    "id": "2026-12-06-rodrigo-giesteira-5-no-grande-premio-csi4-de-baicoi",
@@ -159,7 +161,8 @@
      "url": "https://www.chevaux.info/stockholm-holmen-domine-le-grand-prix-du-csi-4/",
      "data": "7 dez"
     }
-   ]
+   ],
+   "img": "post-2026-12-08-holmen.png"
   },
   {
    "id": "2026-12-05-von-eckermann-vence-o-longines-grand-prix-da-corunha",
@@ -217,6 +220,11 @@
    "texto": "A salvadorenha, secretária-geral da FEI desde 2014, foi eleita à primeira volta com 79 votos, contra 22 de Mark Samuel (Canadá) e 13 de Jack Huang (Taipé Chinês). É a primeira pessoa da América Central a liderar a FEI e a quarta mulher no cargo. Sucede a Ingmar De Vos. «Ser eleita presidente da FEI é uma honra imensa e uma responsabilidade que aceito com grande orgulho e determinação», disse.",
    "fontes": [
     {
+     "nome": "Equnews",
+     "url": "https://equnews.com/article/miscellaneous/sabrina-ibanez-esa-elected-as-new-fei-president",
+     "data": "5 dez"
+    },
+    {
      "nome": "Horse Sport (FEI)",
      "url": "https://horsesport.com/horse-news/sabrina-ibanez-elected-new-fei-president/",
      "data": "5 dez"
@@ -226,7 +234,8 @@
      "url": "https://www.eurodressage.com/2026/12/05/sabrina-ibanez-esa-elected-new-fei-president",
      "data": "5 dez"
     }
-   ]
+   ],
+   "img": "post-2026-12-08-ibanez.png"
   },
   {
    "id": "2026-12-04-rodrigo-giesteira-no-podio-do-csi4-de-baicoi",
