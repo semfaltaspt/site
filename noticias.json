@@ -1,6 +1,50 @@
 {
  "noticias": [
   {
+   "id": "2026-12-07-peder-fredricson-estreia-se-a-vencer-na-taca-do-mundo",
+   "data": "2026-12-07",
+   "tema": "resultados",
+   "pt": false,
+   "destaque": false,
+   "local": "CSI5*-W A Coruña · Espanha",
+   "titulo": "Peder Fredricson estreia-se a vencer na Taça do Mundo",
+   "texto": "O sueco venceu no domingo a sexta etapa da Liga da Europa Ocidental da Taça do Mundo, em A Coruña (CSI5*-W, 1,60 m), com Alcapone des Carmille. É a primeira vitória da carreira numa prova da Taça do Mundo. O português Duarte Seabra também esteve em A Coruña, com Dourados2 e Fernhill Leonardo.",
+   "fontes": [
+    {
+     "nome": "Horse Network",
+     "url": "https://horsenetwork.com/2026/12/three-qualifier-podiums-somebody-get-peder-fredricson-a-coruna/",
+     "data": "7 dez"
+    },
+    {
+     "nome": "World of Showjumping",
+     "url": "https://www.worldofshowjumping.com/World-Cup-events/VIDEO-Alcapone-des-Carmille-gifts-Peder-Fredricson-first-Longines-FEI-Jumping-World-Cup-win-in-A-Coruna.html",
+     "data": "dez"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06-rodrigo-giesteira-5-no-grande-premio-csi4-de-baicoi",
+   "data": "2026-12-06",
+   "tema": "resultados",
+   "pt": true,
+   "destaque": false,
+   "local": "CSI4* Baicoi · Roménia",
+   "titulo": "Rodrigo Giesteira 5.º no Grande Prémio CSI4* de Baicoi",
+   "texto": "A fechar a segunda semana do Phoenix Riders Winter Tour, na Roménia, foi 5.º no Grande Prémio CSI4* (1,55 m) com Karonia.L. Venceu Harm Lahde (Alemanha), com Oak Grove's Commander Bond.",
+   "fontes": [
+    {
+     "nome": "Comité Olímpico de Portugal",
+     "url": "https://comiteolimpicoportugal.pt/configuracoes/lista-de-noticias/rodrigo-giesteira-almeida-fecha-segunda-semana-na-rom%C3%A9nia-com-5%C2%BA-lugar",
+     "data": "6 dez"
+    },
+    {
+     "nome": "Chevaux.info",
+     "url": "https://www.chevaux.info/harm-lahde-simpose-au-grand-prix-de-baicoi/",
+     "data": "7 dez"
+    }
+   ]
+  },
+  {
    "id": "2026-12-04-rodrigo-giesteira-no-podio-do-csi4-de-baicoi",
    "data": "2026-12-04",
    "tema": "resultados",
