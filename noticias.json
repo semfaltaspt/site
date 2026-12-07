@@ -1,6 +1,46 @@
 {
  "noticias": [
   {
+   "id": "2026-12-06-ricardo-gil-santos-vence-o-grande-premio-de-matosinhos",
+   "data": "2026-12-06",
+   "tema": "resultados",
+   "pt": true,
+   "destaque": false,
+   "local": "CSN-A Matosinhos · Gala de Natal",
+   "titulo": "Ricardo Gil Santos vence o Grande Prémio de Matosinhos",
+   "texto": "Com K Le Coupe Parisol, foi o mais rápido dos três conjuntos sem faltas no desempate do Grande Prémio da Gala de Natal (CSN-A, 1,45 m), no Centro Hípico do Porto e Matosinhos, em 36,08 s. Nuno Gomes foi 2.º com HHS Tokyo (36,35 s) e António Matos Almeida 3.º com Corbain WS Z (37,59 s).",
+   "podio": [
+    [
+     "1",
+     "Ricardo Gil Santos",
+     "K Le Coupe Parisol",
+     "36,08 s",
+     "sem faltas"
+    ],
+    [
+     "2",
+     "Nuno Gomes",
+     "HHS Tokyo",
+     "36,35 s",
+     "sem faltas"
+    ],
+    [
+     "3",
+     "António Matos Almeida",
+     "Corbain WS Z",
+     "37,59 s",
+     "sem faltas"
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "Resultados oficiais (Equipe)",
+     "url": "https://online.equipe.com/startlists/1335516",
+     "data": "6 dez"
+    }
+   ]
+  },
+  {
    "id": "2026-12-07-peder-fredricson-estreia-se-a-vencer-na-taca-do-mundo",
    "data": "2026-12-07",
    "tema": "resultados",
