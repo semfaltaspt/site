@@ -8,7 +8,7 @@
    "destaque": false,
    "local": "CSN-A Matosinhos · Gala de Natal",
    "titulo": "Ricardo Gil Santos vence o Grande Prémio de Matosinhos",
-   "texto": "Com K Le Coupe Parisol, foi o mais rápido dos três conjuntos sem faltas no desempate do Grande Prémio da Gala de Natal (CSN-A, 1,45 m), no Centro Hípico do Porto e Matosinhos, em 36,08 s. Nuno Gomes foi 2.º com HHS Tokyo (36,35 s) e António Matos Almeida 3.º com Corbain WS Z (37,59 s).",
+   "texto": "Com K Le Coupe Parisol, foi o mais rápido dos três conjuntos sem faltas no desempate do Grande Prémio da Gala de Natal – Troféu Prof. João Mota (CSN-A, 1,45 m), no Centro Hípico do Porto e Matosinhos, em 36,08 s. Nuno Gomes foi 2.º com HHS Tokyo (36,35 s) e António Matos Almeida 3.º com Corbain WS Z (37,59 s).",
    "podio": [
     [
      "1",
@@ -34,9 +34,41 @@
    ],
    "fontes": [
     {
+     "nome": "Centro Hípico do Porto e Matosinhos (Instagram)",
+     "url": "https://www.instagram.com/chportomatosinhos/",
+     "data": "6 dez"
+    },
+    {
      "nome": "Resultados oficiais (Equipe)",
      "url": "https://online.equipe.com/startlists/1335516",
      "data": "6 dez"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06-tanganho-teatro-equestre-no-quintas-equestrian-center",
+   "data": "2026-12-06",
+   "tema": "bastidores",
+   "pt": true,
+   "destaque": false,
+   "local": "Quintãs Equestrian Center · Arouca",
+   "titulo": "«Tanganho» leva a primeira Volta a Portugal a Cavalo ao Quintãs Equestrian Center",
+   "texto": "De 4 a 6 de dezembro, o Quintãs Equestrian Center, em Arouca, recebeu «Tanganho», espetáculo de teatro equestre sobre José Tanganho, o vencedor da primeira Volta a Portugal a Cavalo, em 1925. Com 15 cavalos em cena, atores, bailarinos, fado e folclore, e Pedro Santos no papel de Tanganho. «O que mais admiro no Tanganho é a forma como soube respeitar o cavalo ao longo de uma prova tão exigente», disse Filipe Ferreira, do Quintãs.",
+   "fontes": [
+    {
+     "nome": "Quintãs Equestrian Center",
+     "url": "https://quintasequestriancenter.com/tanganho/",
+     "data": "dez"
+    },
+    {
+     "nome": "Câmara Municipal de Arouca",
+     "url": "https://www.cm-arouca.pt/visitar/eventos/espetaculo-de-teatro-com-performance-tanganho/",
+     "data": "nov"
+    },
+    {
+     "nome": "DN",
+     "url": "https://www.dn.pt/edicao-diaria/vitria-de-jos-tanganho-em-1925-inspira-teatro-equestre-em-arouca",
+     "data": "2 dez"
     }
    ]
   },
