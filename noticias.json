@@ -45,6 +45,118 @@
    ]
   },
   {
+   "id": "2026-12-06-nicole-holmen-vence-na-estreia-em-4",
+   "data": "2026-12-06",
+   "tema": "resultados",
+   "pt": false,
+   "destaque": false,
+   "local": "Grande Prémio CSI4* · Estocolmo",
+   "titulo": "Nicole Holmén vence o Grande Prémio de Estocolmo na estreia em 4*",
+   "texto": "No primeiro concurso CSI4* da carreira, a sueca ganhou o Sweden H&M Grand Prix com H&M Que Sera, sem faltas no percurso e no desempate. Wilma McMahon (Suécia), com Cicci BJN, foi 2.ª e Marlon Modolo Zanotelli (Brasil), com Eddie G Z, 3.º. A égua, de 16 anos, já tinha sido montada por Peder Fredricson e Nicola Philippaerts.",
+   "podio": [
+    [
+     "1",
+     "Nicole Holmén (SWE)",
+     "H&M Que Sera",
+     "",
+     "sem faltas"
+    ],
+    [
+     "2",
+     "Wilma McMahon (SWE)",
+     "Cicci BJN",
+     "",
+     "sem faltas"
+    ],
+    [
+     "3",
+     "Marlon Modolo Zanotelli (BRA)",
+     "Eddie G Z",
+     "",
+     "sem faltas"
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "Tidningen Ridsport",
+     "url": "https://www.tidningenridsport.se/dromdebut-for-nicole-holmen-vinner-sweden-hm-grand-prix/",
+     "data": "6 dez"
+    },
+    {
+     "nome": "Chevaux.info",
+     "url": "https://www.chevaux.info/stockholm-holmen-domine-le-grand-prix-du-csi-4/",
+     "data": "7 dez"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-von-eckermann-vence-o-longines-grand-prix-da-corunha",
+   "data": "2026-12-05",
+   "tema": "resultados",
+   "pt": false,
+   "destaque": false,
+   "local": "CSI5*-W · Corunha",
+   "titulo": "Henrik von Eckermann vence o Longines Grand Prix da Corunha",
+   "texto": "Com Qasirah van de Reistenhoek, o sueco foi o único abaixo dos 40 segundos no desempate a 14 da prova de 1,55 m, em 39,62 s. Foi a segunda vitória dele no fim de semana. Lorenzo de Luca (Itália), com Denver de Talma, foi 2.º em 40,80 s e Victor Bettendorf (Luxemburgo), com Encore Toi du Linon, 3.º em 41,48 s.",
+   "podio": [
+    [
+     "1",
+     "Henrik von Eckermann (SWE)",
+     "Qasirah van de Reistenhoek",
+     "39,62 s",
+     "desempate"
+    ],
+    [
+     "2",
+     "Lorenzo de Luca (ITA)",
+     "Denver de Talma",
+     "40,80 s",
+     "desempate"
+    ],
+    [
+     "3",
+     "Victor Bettendorf (LUX)",
+     "Encore Toi du Linon",
+     "41,48 s",
+     "desempate"
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "Chronicle of the Horse",
+     "url": "https://chronofhorse.com/en/article/Von-Eckermann-And-Qasirah-Van-De-Reistenhoek-Win-Longines-Grand-Prix-At-La-Coruna-CSI5W/",
+     "data": "5 dez"
+    },
+    {
+     "nome": "Spring-Reiter",
+     "url": "https://www.spring-reiter.de/en/henrik-von-eckermann-triumphiert-im-longines-grand-prix-beim-csi5-in-a-coruna/",
+     "data": "6 dez"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-sabrina-ibanez-eleita-presidente-da-fei",
+   "data": "2026-12-05",
+   "tema": "bastidores",
+   "pt": false,
+   "destaque": false,
+   "local": "FEI · Assembleia Geral em Jiangyin",
+   "titulo": "Sabrina Ibáñez é a nova presidente da FEI",
+   "texto": "A salvadorenha, secretária-geral da FEI desde 2014, foi eleita à primeira volta com 79 votos, contra 22 de Mark Samuel (Canadá) e 13 de Jack Huang (Taipé Chinês). É a primeira pessoa da América Central a liderar a FEI e a quarta mulher no cargo. Sucede a Ingmar De Vos. «Ser eleita presidente da FEI é uma honra imensa e uma responsabilidade que aceito com grande orgulho e determinação», disse.",
+   "fontes": [
+    {
+     "nome": "Horse Sport (FEI)",
+     "url": "https://horsesport.com/horse-news/sabrina-ibanez-elected-new-fei-president/",
+     "data": "5 dez"
+    },
+    {
+     "nome": "Eurodressage",
+     "url": "https://www.eurodressage.com/2026/12/05/sabrina-ibanez-esa-elected-new-fei-president",
+     "data": "5 dez"
+    }
+   ]
+  },
+  {
    "id": "2026-12-04-rodrigo-giesteira-no-podio-do-csi4-de-baicoi",
    "data": "2026-12-04",
    "tema": "resultados",
