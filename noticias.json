@@ -1,6 +1,78 @@
 {
  "noticias": [
   {
+   "id": "2026-12-09-julien-epaillard-vence-a-primeira-grande-prova-de-genebra",
+   "data": "2026-12-09",
+   "tema": "resultados",
+   "pt": false,
+   "destaque": false,
+   "local": "CSI5* CHI Genebra · Suíça",
+   "titulo": "Epaillard abre o centenário de Genebra a vencer",
+   "texto": "Julien Epaillard ganhou na quarta-feira o Prix des Communes Genevoises (CSI5*, 1,55 m, contra o relógio), a primeira grande prova do CHI de Genebra, que este ano celebra 100 anos. Com Donatello d’Auge, foi o mais rápido sem faltas, em 61,33 s, à frente de Scott Brash com Hello Chadora Lady (62,23 s) e de Daniel Deusser com Navarro van het Eelshof (63,21 s). McLain Ward foi 4.º com First Lady. A prova qualifica para o Rolex Grand Prix de domingo.",
+   "podio": [
+    [
+     "1",
+     "Julien Epaillard",
+     "Donatello d'Auge",
+     "61,33 s",
+     "sem faltas"
+    ],
+    [
+     "2",
+     "Scott Brash",
+     "Hello Chadora Lady",
+     "62,23 s",
+     "sem faltas"
+    ],
+    [
+     "3",
+     "Daniel Deusser",
+     "Navarro van het Eelshof",
+     "63,21 s",
+     "sem faltas"
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "World of Showjumping",
+     "url": "https://www.worldofshowjumping.com/Rolex-Grand-Slam-events/VIDEO-Julien-Epaillard-and-Donatello-d-Auge-top-Wednesday-s-CSI5-155m-Prix-des-Communes-Genevoises-at-CHI-Geneve.html",
+     "data": "10 dez"
+    },
+    {
+     "nome": "ClipMyHorse.TV",
+     "url": "https://www.clipmyhorse.tv/pt_PT/news/a76b8804-3645-4022-b10d-8bc88cd21edf",
+     "data": "9 dez"
+    },
+    {
+     "nome": "Resultados oficiais (CHI Genève)",
+     "url": "https://www.chi-geneve.ch/en/Results/Results-List/Results.html?EventID=383&CompID=12107",
+     "data": "9 dez"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-fep-propoe-novo-criterio-para-a-taca-do-mundo",
+   "data": "2026-12-08",
+   "tema": "bastidores",
+   "pt": true,
+   "destaque": false,
+   "local": "Federação Equestre Portuguesa",
+   "titulo": "FEP propõe o ranking de conjuntos como critério para a Taça do Mundo",
+   "texto": "A Federação Equestre Portuguesa propõe que a escolha dos conjuntos portugueses para as provas da Taça do Mundo passe a ter como referência o FEI Combination Ranking, que avalia o conjunto cavaleiro e cavalo, e não apenas o cavaleiro. Nos FEI Wild Cards, a FEP passa a seguir os critérios da FEI, que fica com a decisão final. Os pedidos individuais devem chegar com pelo menos seis semanas de antecedência; os de equipas até à 13.ª segunda-feira antes da prova. As alterações ainda vão a nova consulta junto dos cavaleiros antes de entrarem em vigor.",
+   "fontes": [
+    {
+     "nome": "Equisport",
+     "url": "https://www.equisport.pt/noticias/fep-reve-procedimentos-para-candidaturas-as-tacas-do-mundo-e-pedidos-de-fei-wild-cards/",
+     "data": "8 dez"
+    },
+    {
+     "nome": "FEP",
+     "url": "https://www.fep.pt/noticias",
+     "data": "4 dez"
+    }
+   ]
+  },
+  {
    "id": "2026-12-06-ricardo-gil-santos-vence-o-grande-premio-de-matosinhos",
    "data": "2026-12-06",
    "tema": "resultados",
